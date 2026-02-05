@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rifai | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">Rifai</div>
+
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><button id="toggle-theme">🌙</button></li>
+  </ul>
+</nav>
+
+
+
+<header class="hero">
+  <div class="hero-content">
+    <div class="hero-text">
+      <h1>Muhammad Rifai</h1>
+      <p>Graphic Designer</p>
+      <a href="#portfolio" class="btn-primary">View Portfolio</a>
+    </div>
+
+    <div class="hero-image">
+      <img src="E:\dunlud\IMG_1370.JPG" alt="Foto Rifai">
+    </div>
+  </div>
+</header>
+
+
+<section id="about" class="about">
+  <div class="about-container">
+
+    <!-- ABOUT TEXT -->
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>
+        Saya adalah seorang Graphic Designer yang berfokus pada pembuatan visual
+        yang komunikatif, estetis, dan relevan dengan kebutuhan brand.
+        Berpengalaman dalam desain poster, branding, dan konten visual digital
+        dengan pendekatan yang profesional dan konsisten.
+      </p>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="about-skills">
+      <h3>My Skills</h3>
+
+      <div class="skill">
+        <span>Adobe Photoshop</span>
+        <div class="skill-bar">
+          <div class="skill-fill" style="width: 90%;"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <span>Adobe Illustrator</span>
+        <div class="skill-bar">
+          <div class="skill-fill" style="width: 85%;"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <span>Branding</span>
+        <div class="skill-bar">
+          <div class="skill-fill" style="width: 80%;"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <span>Poster Design</span>
+        <div class="skill-bar">
+          <div class="skill-fill" style="width: 88%;"></div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<section id="portfolio" class="reveal">
+  <h2>Portfolio</h2>
+
+  <div class="filter">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="poster">Poster</button>
+    <button data-filter="logo">Logo</button>
+    <button data-filter="merch">Merch</button>
+  </div>
+
+  <div class="grid">
+    <div class="card poster"><img src="E:\PHOTOSHOP\HANABIE.jpg" alt=""></div>
+    <div class="card poster"><img src="E:\PHOTOSHOP\Frankie Valli Cant take my eyes off you.png" alt=""></div>
+    <div class="card poster"><img src="E:\PHOTOSHOP\MOTIVATOD tegstur.jpg" alt=""></div>
+    <div class="card poster"><img src="E:\PHOTOSHOP\POPPY no tekstur.jpg" alt=""></div>
+    <div class="card poster"><img src="E:\PHOTOSHOP\The PANTURAS.jpg" alt=""></div>
+    <div class="card poster"><img src="E:\PHOTOSHOP\STARS AND RABBIT.jpg" alt=""></div>
+    <div class="card poster"><img src="E:\PHOTOSHOP\REALITY CLUB HEARTBREAK SESH.jpg" alt=""></div>
+    <div class="card flyer"><img src="E:\PHOTOSHOP\DVF ASSET COLLECT\CALLING FOR TALENT REV.jpg" alt=""></div>
+    <div class="card merch"><img src="E:\PHOTOSHOP\Cant take my eyes off u\Artboard 1 copy.png" alt=""></div>
+    <div class="card poster"><img src="E:\PHOTOSHOP\KLAIRO WIP.jpg" alt=""></div>
+    <div class="card flyer"><img src="E:\LINERA ARCHIVE\feed.png" alt=""></div>
+    <div class="card flyer"><img src="E:\LINERA ARCHIVE\L CHALLENGE SLIDE 1-02.png" alt=""></div>
+    <div class="card flyer"><img src="E:\LINERA ARCHIVE\2-02.png" alt=""></div>
+    <div class="card merch"><img src="E:\PHOTOSHOP\Cant take my eyes off u\Artboard 1 copy 2.png" alt=""></div>
+  </div>
+</section>
+
+<section id="contact" class="reveal">
+  <h2>Contact</h2>
+  <p>Email: ripaixd@gmail.com</p>
+  <p>Instagram: @repae._</p>
+</section>
+
+<footer>
+  <p>© 2026 Rifai</p>
+</footer>
+
+<div class="popup" id="popup">
+  <span id="close">&times;</span>
+  <img id="popup-img">
+</div>
+
+<script src="script.js"></script>
+
+<script>
+  const toggleBtn = document.getElementById("toggle-theme");
+
+  toggleBtn.addEventListener("click", () => {
+    document.body.classList.toggle("dark");
+
+    if (document.body.classList.contains("dark")) {
+      toggleBtn.textContent = "☀️";
+    } else {
+      toggleBtn.textContent = "🌙";
+    }
+  });
+</script>
+
+</script>
+</body>
+</html>
